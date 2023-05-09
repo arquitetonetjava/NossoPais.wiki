@@ -70,8 +70,10 @@ Em situações de desequilíbrios provocadas por excesso ou escassez de demanda 
 Se a situação é de excesso de demanda agregada, então existe uma pressão inflacionária em curso (inflação de demanda) e o imposto progressivo permi¬tiria ao governo acumular superávit orçamentário, retirando renda de circula¬ção (ou seja, retirando o excesso de demanda de mercado). 
 Vamos ver como isso ocorre através de um exemplo com o IR – nosso exemplo paradigmático e mais representativo dentre os impostos progressivos – nos dois casos possíveis de desequilíbrio macroeconômico:
 
-
-<b>Situação 1</b>
+<div>
+   <b>Situação 1</b>
+</div>
+<br />
 **Período de prosperidade econômica (pressão inflacionária) **
 Suponha que a economia de um país esteja atravessando um período de pros¬peridade e que o salário médio dos contribuintes aumentou de R$ 3.000,00 para R$ 5.000,00. Considere ainda a seguinte tabela progressiva mensal para o cálculo do IR.
 ![](https://github.com/arquitetonetjava/MeuPais/blob/main/Images/3.png)
