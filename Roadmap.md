@@ -7,7 +7,7 @@ Engenharia de Requisitos
 3. Casos de Uso
 4. Diagrama de Classes
 
-| Engenharia de Software | Feito 
+| Engenharia de Software | % Concluído | 
 | ------------------------ | ------------- | 
 | Engenharia de Requisitos  | -------------  |
 | Arquiteturas de Software  | -------------  | 
@@ -17,7 +17,7 @@ Engenharia de Requisitos
 
 
 
-| Arquitetura de Soluções | Feito | 
+| Arquitetura de Soluções | % Concluído |
 | ------------------------ | ------------- | 
 | Engenharia de Requisitos  | -------------  |
 | Engenharia de Requisitos  | -------------  |
@@ -26,7 +26,7 @@ Engenharia de Requisitos
 | Engenharia de Requisitos  | -------------  |
 | Engenharia de Requisitos  | -------------  |
 
-| Desenvolvimento | Feito |
+| Desenvolvimento | % Concluído |
 | ------------------------ | ------------- | 
 | Engenharia de Requisitos  | -------------  |
 | Engenharia de Requisitos  | -------------  |
