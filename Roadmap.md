@@ -20,6 +20,11 @@ Engenharia de Requisitos
 | Arquitetura de Soluções | Feito | 
 | ------------------------ | ------------- | 
 | Engenharia de Requisitos  | Content Cell  |
+| Engenharia de Requisitos  | Content Cell  |
+| Engenharia de Requisitos  | Content Cell  |
+| Engenharia de Requisitos  | Content Cell  |
+| Engenharia de Requisitos  | Content Cell  |
+| Engenharia de Requisitos  | Content Cell  |
 
 | Desenvolvimento | Feito |
 | ------------------------ | ------------- | 
