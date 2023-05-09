@@ -1,8 +1,13 @@
 Eu moro em um país de tamanho continental, que possui 207 milhões de pessoas, 5.570 municípios, 26 estados e 1 Distrito Federal. Nesse país há abundante flora e fauna, dentre as quais há peculiaridades que só se encontram por aqui. Os recursos naturais finitos parecem que jamais se acabarão; os rios, os mares, as montanhas, as florestas… enchem os olhos de quem os veem. Que país maravilhoso, feito com esmero e capricho!
+
 Eu moro em um país que “fora criado” devido à ganância de encontrar novas terras, novos horizontes, e com isso novos lucros para manter as regalias de cortes falidas moral e financeiramente, mas que precisavam mostrar a vida nababesca que tiveram em outrora.
+
 Nesta perspectiva, iniciou-se a exploração de uma das nossas principais riquezas, e a que deu o nome a este país. Primeiro foi o Pau-Brasil, depois a cana de açúcar, depois os metais preciosos, ainda veio o café. Riquezas essas que precisavam de extensa mão de obra para a sua extração; no início os nativos da terra, depois os exportados de além mar, mais especificamente das regiões subsaarianas.
+
 Moro em um país que a despeito de se manter economicamente ativo, levou o seu sistema escravocrata até o limiar do século XIX, na contra mão de outras nações, inclusive vizinhas, que já haviam abolido tal sistema muito antes. O meu país demorou para perceber que precisava abolir a escravatura, e quando o fez, não foi antes de sofrer pressão de dentro e principalmente de fora.
+
 Com o tempo, o país foi tentando entrar em um rumo de modernidade, baseando-se em exemplos internacionais que haviam dado certo, mas a manutenção de velhos hábitos enraizado no seio da sociedade do meu país atrasou e muito a sua modernização.
+
 No afã de mudar a sua realidade e apagar as marcas de mais de três séculos do regime escravagista, o meu país promoveu o ingresso de pessoas vindas de diversas partes do mundo; cedeu terras, elaborou leis, fomentou que tais pessoas pudessem trabalhar nas lavouras cafeeira, canavieira, algodoeira… e que ajudassem a povoar mais a nação, promovendo mais ainda a miscigenação tão presente no cerne deste país.
 
 Os tributos são a principal fonte de geração de receitas do governo. Já sabe¬mos que o governo precisa se financiar, isto é, gerar receitas a fim de conseguir realizar os seus gastos – os chamados gastos públicos.
