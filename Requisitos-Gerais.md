@@ -71,7 +71,7 @@ Se a situação é de excesso de demanda agregada, então existe uma pressão in
 Vamos ver como isso ocorre através de um exemplo com o IR – nosso exemplo paradigmático e mais representativo dentre os impostos progressivos – nos dois casos possíveis de desequilíbrio macroeconômico:
 
 
-**Situação 1 **
+<b>Situação 1</b>
 **Período de prosperidade econômica (pressão inflacionária) **
 Suponha que a economia de um país esteja atravessando um período de pros¬peridade e que o salário médio dos contribuintes aumentou de R$ 3.000,00 para R$ 5.000,00. Considere ainda a seguinte tabela progressiva mensal para o cálculo do IR.
 ![](https://github.com/arquitetonetjava/MeuPais/blob/main/Images/3.png)
