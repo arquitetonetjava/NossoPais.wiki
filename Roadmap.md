@@ -1,10 +1,3 @@
-Engenharia de Software
-
-- [x] \Requisitos
-- [ ] Micro Front End
-- [ ] Casos de Uso
-- [ ] Diagrama de Classes
-
 | Engenharia de Software | % Concluído | 
 | ------------------------ | ------------- | 
 | Engenharia de Requisitos  | -------------  |
