@@ -18,7 +18,7 @@
 | ------------------------ | ------------- | 
 | Arquitetura DDD  | 0 %  | 
 | Repository Pattern  | 0 %  |
-| IC  | -------------  |
+| IC  | 0 %  |
 | Web Api - Nestjs  | 0 %  |
 | Web Api - .Net  | 0 %  |
 | Engenharia de Requisitos  | 0 %  |
