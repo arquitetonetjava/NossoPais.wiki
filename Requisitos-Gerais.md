@@ -35,8 +35,7 @@ A carga fiscal de um país é considerada progressiva quando o percentual do im�
 Em contrapartida, uma carga fiscal regressiva é aquela cujo percentual do imposto a ser pago diminui com o aumento da renda e o resultado é que, após a tributação, temos uma piora na distribuição de renda (ou seja: uma maior concentração da renda gerada) na sociedade em relação àquela distribuição que seria acarretada caso a tributação não se tivesse realizado. 
 Já uma carga fiscal neutra – ou proporcional – é aquela na qual o percentual do imposto a ser pago permanece inalterado independentemente do nível de renda. Nesse caso, não há alteração na distribuição de renda na sociedade. 
 Uma forma de verificar os efeitos da carga fiscal sobre a distribuição de renda é através da Curvas de Lorenz, demonstrada na Figura 2.1:
- 
-![](https://github.com/arquitetonetjava/MeuPais/tree/main/Images/1.png)
+![(https://github.com/arquitetonetjava/MeuPais/tree/main/Images/1.png)]
 A Curva de Lorenz consiste num gráfico muito utilizado pelos economistas, que procura representar a desigualdade de renda entre os agregados familia¬res existentes em uma sociedade ou economia. 
 Vamos primeiro imaginar uma situação hipotética, em que houvesse uma per¬feita igualdade econômica, ou seja, uma situação na qual todos os indivíduos (ou agregados familiares) auferissem a mesma proporção da renda gerada numa determinada economia. 
 Para representar graficamente isso, precisaríamos ordenar os agregados fami¬liares (que estão representados no eixo das abscissas – eixo x) e o percentual da renda gerada nessa sociedade (que é representado no eixo das ordenadas – eixo y) que corresponde a cada parcela da população. 
