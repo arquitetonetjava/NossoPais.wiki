@@ -10,7 +10,7 @@
 | Linux  | 0 %  | 
 | Kafka  | 0 %  |
 | Kubernetes  | 0 %  |
-| Engenharia de Requisitos  | 0 %  |
+| Identity Solution  | 0 %  |
 | Engenharia de Requisitos  | 0 %  |
 | Engenharia de Requisitos  | 0 % |
 
@@ -19,7 +19,7 @@
 | Arquitetura DDD  | 0 %  | 
 | Repository Pattern  | 0 %  |
 | IC  | 0 %  |
-| Web Api - Nestjs  | 0 %  |
+| CQRS  | 0 %  |
 | Web Api - .Net  | 0 %  |
 | Engenharia de Requisitos  | 0 %  |
 
