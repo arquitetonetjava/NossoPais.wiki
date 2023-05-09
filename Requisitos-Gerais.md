@@ -35,7 +35,9 @@ A carga fiscal de um país é considerada progressiva quando o percentual do im�
 Em contrapartida, uma carga fiscal regressiva é aquela cujo percentual do imposto a ser pago diminui com o aumento da renda e o resultado é que, após a tributação, temos uma piora na distribuição de renda (ou seja: uma maior concentração da renda gerada) na sociedade em relação àquela distribuição que seria acarretada caso a tributação não se tivesse realizado. 
 Já uma carga fiscal neutra – ou proporcional – é aquela na qual o percentual do imposto a ser pago permanece inalterado independentemente do nível de renda. Nesse caso, não há alteração na distribuição de renda na sociedade. 
 Uma forma de verificar os efeitos da carga fiscal sobre a distribuição de renda é através da Curvas de Lorenz, demonstrada na Figura 2.1:
+
 ![](https://github.com/arquitetonetjava/MeuPais/blob/main/Images/1.png)
+
 A Curva de Lorenz consiste num gráfico muito utilizado pelos economistas, que procura representar a desigualdade de renda entre os agregados familia¬res existentes em uma sociedade ou economia. 
 Vamos primeiro imaginar uma situação hipotética, em que houvesse uma per¬feita igualdade econômica, ou seja, uma situação na qual todos os indivíduos (ou agregados familiares) auferissem a mesma proporção da renda gerada numa determinada economia. 
 Para representar graficamente isso, precisaríamos ordenar os agregados fami¬liares (que estão representados no eixo das abscissas – eixo x) e o percentual da renda gerada nessa sociedade (que é representado no eixo das ordenadas – eixo y) que corresponde a cada parcela da população. 
@@ -45,6 +47,7 @@ Evidentemente sabemos que, nas economias reais, isso nunca ocorre: aos 10% da po
 
 Na Figura 2.1 acima, temos duas representações da Curva de Lorenz: uma para o ano de 1990 (traçado pontilhado em azul) e outra para 1995 (traçado cheio em azul). A partir do que vimos sobre a definição da curva, podemos agora interpretar esse gráfico, chegando à conclusão de que houve uma piora na distribuição de renda nessa sociedade nesses cinco anos (precisaríamos então averiguar os motivos pelos quais isso aconteceu). 
 Para nossos propósitos neste momento – investigar os efeitos da cobrança de tri¬butos sobre a distribuição de renda da sociedade –, vamos utilizar a Figura 2.2 para visualizar melhor os impactos dos impostos progressivos, regressivos e neutros:
+
 ![](https://github.com/arquitetonetjava/MeuPais/blob/main/Images/2.png)
 
 Temos aqui representadas quatro situações: A, B, C e D. A situação A corres¬ponde à nossa reta da perfeita igualdade (ou seja, é uma situação hipotética – que não existe na realidade – mas que serve de base de comparação entre diferentes situações reais possíveis). 
@@ -63,18 +66,20 @@ Se a situação é de excesso de demanda agregada, então existe uma pressão in
 Vamos ver como isso ocorre através de um exemplo com o IR – nosso exemplo paradigmático e mais representativo dentre os impostos progressivos – nos dois casos possíveis de desequilíbrio macroeconômico:
 
 
-Situação 1 
-Período de prosperidade econômica (pressão inflacionária) 
+**Situação 1 **
+**Período de prosperidade econômica (pressão inflacionária) **
 Suponha que a economia de um país esteja atravessando um período de pros¬peridade e que o salário médio dos contribuintes aumentou de R$ 3.000,00 para R$ 5.000,00. Considere ainda a seguinte tabela progressiva mensal para o cálculo do IR.
- 
+![](https://github.com/arquitetonetjava/MeuPais/blob/main/Images/3.png)
 
 Nosso primeiro passo será calcular o imposto devido e a renda líquida para o salário médio de R$ 3.000,00:
- 
+
+ ![](https://github.com/arquitetonetjava/MeuPais/blob/main/Images/4.png)
 
 Valor do imposto pago: R$ 100,00 
 Renda Líquida do Contribuinte: 3.000 - 100 = 2.900,00 
 Agora precisamos apenas refazer as contas para o novo salário médio, de R$ 5.000,00, e verificar o que aconteceu:
- 
+
+ ![](https://github.com/arquitetonetjava/MeuPais/blob/main/Images/5.png)
 
 Valor do imposto pago: R$ 500,00 
 Renda Líquida do Contribuinte: 5.000 - 500 = 4.500,00
