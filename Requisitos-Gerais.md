@@ -91,7 +91,8 @@ Renda Líquida do Contribuinte: 5.000 - 500 = 4.500,00
 
 
 
-Situação 2 
+Situação 2
+
 Período de recessão econômica (pressão deflacionária) 
 Vamos supor agora a situação inversa: que a economia esteja atravessando um período de crise econômica (recessão) e que o salário médio dos contribuin¬tes tenha caído de R$ 5.000,00 para R$ 3.000,00. Considere a mesma tabela mensal para o cálculo do IR do exemplo anterior. 
 Como já fizemos os cálculos para o imposto devido e para a renda líquida média em ambas as situações, não será necessário repeti-los. Nós apenas in¬vertemos a situação: 
