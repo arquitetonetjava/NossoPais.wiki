@@ -10,7 +10,7 @@ Com o tempo, o país foi tentando entrar em um rumo de modernidade, baseando-se 
 
 No afã de mudar a sua realidade e apagar as marcas de mais de três séculos do regime escravagista, o meu país promoveu o ingresso de pessoas vindas de diversas partes do mundo; cedeu terras, elaborou leis, fomentou que tais pessoas pudessem trabalhar nas lavouras cafeeira, canavieira, algodoeira… e que ajudassem a povoar mais a nação, promovendo mais ainda a miscigenação tão presente no cerne deste país.
 
-Os tributos são a principal fonte de geração de receitas do governo. Já sabemos que o governo precisa se financiar, isto é, gerar receitas a fim de conseguir realizar os seus gastos – os chamados gastos públicos.
+_Os tributos são a principal fonte de geração de receitas do governo. Já sabemos que o governo precisa se financiar, isto é, gerar receitas a fim de conseguir realizar os seus gastos – os chamados gastos públicos._
 
 ## 1.1 IMPOSTOS, TAXAS E CONTRIBUIÇÕES
 
