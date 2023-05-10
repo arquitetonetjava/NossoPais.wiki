@@ -6,6 +6,7 @@ Cadastro de Impostos - (Federal, estadual e municipal)
 
 Calculo de reajuste de salário
 
+Cadastrar Cidadão
 
 ## Diagrama de Classe
 
