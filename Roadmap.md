@@ -7,8 +7,8 @@
 
 | Arquitetura de Soluções / Infra | % Concluído |
 | ------------------------ | ------------- | 
-| Linux  | 0 %  | 
-| Kubernetes  | 0 %  |
+| Linux  | 100 %  | 
+| Kubernetes  | 100 %  |
 | Kafka  | 0 %  |
 | Identity Solution  | 0 %  |
 | Containers front-end  | 0 %  |
@@ -22,13 +22,15 @@
 | Repository Pattern  | 0 %  |
 | IC  | 0 %  |
 | CQRS  | 0 %  |
+| Microserviço Front-end - Teste - Angular  | 100 %  |
+| Microserviço Front-back - Teste- NestJs/MongoDb  | 100 %  |
 | xxxxxx  | 0 %  |
 | xxxxxx  | 0 %  |
 
 | Desenvolvimento | % Concluído |
 | ------------------------ | ------------- | 
-| xxxxxx  | 0 %  |
-| xxxxxx  | 0 %  |
+| Microserviço Front-end - Teste - Angular  | 100 %  |
+| Microserviço Front-back - Teste- NestJs/MongoDb  | 100 %  |
 | xxxxxx  | 0 %  |
 | xxxxxx  | 0 %  |
 
