@@ -12,7 +12,7 @@ No afã de mudar a sua realidade e apagar as marcas de mais de três séculos do
 
 Os tributos são a principal fonte de geração de receitas do governo. Já sabemos que o governo precisa se financiar, isto é, gerar receitas a fim de conseguir realizar os seus gastos – os chamados gastos públicos.
 
-2.1 IMPOSTOS, TAXAS E CONTRIBUIÇÕES
+## 1.1 IMPOSTOS, TAXAS E CONTRIBUIÇÕES
 
 Os tributos se subdividem em três diferentes espécies (ou tipos), que são os impostos, as taxas (juntamente com as tarifas) e as contribuições.
 
@@ -21,7 +21,7 @@ Imposto é o tipo de tributo cuja obrigação tem por fato gerador uma situaçã
 As taxas e as chamadas tarifas são os tributos instituídos para remunerar um determinado serviço (ou uma determinada atividade) especial do Estado, que são cobrados somente dos contribuintes que de fato se utilizam desse serviço ou atividade (ou daqueles que os tenham à sua disposição). Dito de outro modo: são aqueles tributos que têm como fato gerador a utilização, por parte do contribuinte, de um serviço específico (e divisível) que é colocado à sua disposição. A diferença entre taxas e tarifas é que as taxas são compulsórias (obrigatórias), como a taxa de lixo, por exemplo, (que todos precisam pagar), enquanto que as tarifas decorrem da autonomia da vontade do indivíduo, ou seja, ele pode escolher se pagará a tarifa ou não (caso decida se irá ou não fazer uso do bem ou serviço público que está sendo colocado à disposição pelo Estado). Um exemplo deste tipo é a tarifa de emissão de passaportes. 
 Já as contribuições podem ser de dois tipos: especial ou de melhoria. No primeiro caso, a contribuição possui uma destinação específica para um determinado grupo ou atividade. Esse é o caso das contribuições para o Instituto Nacional de Seguridade Social (INSS), para o Programa de Integração Social (PIS) e para o Programa de Formação do Patrimônio do Servidor Público (PASEP). O segundo tipo – contribuições de melhoria – se refere às contribuições que estão vinculadas a algum projeto ou obra que resulte em algum benefício para o cidadão, por exemplo, uma obra pública que valorize o imóvel do contribuinte. É importante ressaltar que compete exclusivamente à União instituir contribuições sociais, de intervenção no domínio econômico e de interesse das categorias profissionais ou econômicas.
 
-2.2 IMPOSTOS DIRETOS E INDIRETOS 
+## 1.2 IMPOSTOS DIRETOS E INDIRETOS 
 Existem duas grandes classes de impostos, que são os tributos diretos e os indiretos. Vejamos: 
 	Tributos diretos: são aqueles que incidem diretamente sobre os rendimentos – variável fluxo –, ou sobre a riqueza – variável estoque – dos agentes econômicos, sejam eles pessoas físicas – indivíduos –, sejam eles pessoas jurídicas – empresas. São exemplos de tributos diretos o Imposto de Renda Pessoa Física (IRPF) e o Imposto de Renda Pessoa Jurídica (IRPJ). 
 	Tributos indiretos: são aqueles que incidem indiretamente, ou seja, incidem sobre os bens e serviços que satisfazem às necessidades dos indivíduos. O Imposto sobre Circulação de Mercadorias e Serviços (ICMS) é um exemplo representativo dessa classe de tributos. 
@@ -35,7 +35,7 @@ Como vimos anteriormente, por exemplo, o IRPF – um típico imposto direto – 
 Já na segunda alternativa, caso os impostos indiretos predominem, as camadas menos privilegiadas da população estarão dando a maior contribuição para o bolo tributário. 
 Então, o que se pode concluir é que o peso relativo de cada um dos lados afeta a eficiência do sistema de tributação como um instrumento de correção das desigualdades na distribuição de renda.
 	
-2.3 IMPOSTOS PROGRESSIVOS, REGRESSIVOS E NEUTROS 
+## 1.3 IMPOSTOS PROGRESSIVOS, REGRESSIVOS E NEUTROS 
 A carga fiscal de um país é considerada progressiva quando o percentual do imposto a ser pago aumenta com o aumento no nível da renda e o resultado, após a cobrança dos tributos, gera uma melhor distribuição de renda na sociedade. (já vimos na Unidade 1 que a progressividade é um dos critérios que deveriam ser seguidos a fim de que um sistema fiscal pudesse ser considerado justo). 
 Em contrapartida, uma carga fiscal regressiva é aquela cujo percentual do imposto a ser pago diminui com o aumento da renda e o resultado é que, após a tributação, temos uma piora na distribuição de renda (ou seja: uma maior concentração da renda gerada) na sociedade em relação àquela distribuição que seria acarretada caso a tributação não se tivesse realizado. 
 Já uma carga fiscal neutra – ou proporcional – é aquela na qual o percentual do imposto a ser pago permanece inalterado independentemente do nível de renda. Nesse caso, não há alteração na distribuição de renda na sociedade. 
@@ -62,7 +62,7 @@ Então, partindo da situação B:
 	caso fosse aplicada uma tributação regressiva → haveria um deslocamento da Curva de Lorenz para a posição D, mais distante de nossa reta da perfeita igualdade e que representa que houve, nessa sociedade, uma piora na equidade, ou um aumento da desigualdade de renda. 
 	caso fosse aplicada uma tributação proporcional ou neutra → não haveria deslocamento da Curva de Lorenz e ela permaneceria na posição B, representando que não houve, nessa sociedade, nenhuma alteração na distribuição de renda. 
 
-2.3.1 Efeitos anticíclicos dos impostos progressivos 
+1.3.1 Efeitos anticíclicos dos impostos progressivos 
 Para além de sua característica de redistribuir progressivamente a renda na sociedade, os impostos progressivos possuem também um forte caráter anticíclico, constituindo-se, dentro do marco keynesiano, num instrumento automático de estabilização macroeconômica. De fato, segundo Silva (2001, p. 183):
 
 Em situações de desequilíbrios provocadas por excesso ou escassez de demanda agregada, uma maior progressividade no Imposto sobre a Renda constituirse-ia, dentro das hipóteses Keynesianas, num instrumento automático de estabilização. Se a situação é inflacionária, o imposto progressivo provocaria um aumento da renda nominal, permitindo ao governo acumular superávit orçamentário com o propósito de retirar o excesso de demanda do mercado. Efeito oposto deveria ocorrer no caso de depressão. A queda na receita seria maior que o decréscimo na renda nominal, provocando, indiretamente, um aumento na renda disponível dos indivíduos, que poderia, então, ser utilizada para aumentar o nível de demanda.
@@ -98,7 +98,8 @@ Vamos supor agora a situação inversa: que a economia esteja atravessando um pe
 Como já fizemos os cálculos para o imposto devido e para a renda líquida média em ambas as situações, não será necessário repeti-los. Nós apenas invertemos a situação: 
 1.	No início (antes da crise), o salário médio era de R$ 5.000,00, o imposto devido era R$ 500,00 e a renda líquida do contribuinte, de R$ 4.500,00. 
 2.	Com a crise, o salário médio caiu para R$ 3.000,00, o imposto devido para R$100,00 e a renda líquida do contribuinte ficou R$ 2.900,00. 
-3.	Referencias
+
+## 2 Referencias
 
 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
