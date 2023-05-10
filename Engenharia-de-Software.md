@@ -1,6 +1,6 @@
 ## UX
 
-Micro Front-End
+Micro Front-End (Angular, React, Vue)
 
 ## Casos de Uso
 
