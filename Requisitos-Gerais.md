@@ -101,7 +101,7 @@ Como já fizemos os cálculos para o imposto devido e para a renda líquida méd
 
 ## 2 Referencias
 
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 
 Universidade Federal de Santa Catarina Centro Sócio–Econômico Departamento de Ciências Econômicas Curso de graduação em CIÊNCIAS ECONÔMICAS a distância
