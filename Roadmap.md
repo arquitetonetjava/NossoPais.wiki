@@ -30,13 +30,3 @@
 | Microserviço Back-back - Teste- .Net/MsSql  | 0 %  |
 | Microserviço Back-back - Teste- Java/Oracle  | 0 %  |
 
-| Desenvolvimento | % Concluído |
-| ------------------------ | ------------- | 
-| Microserviço Front-end - Teste - Angular  | 100 %  |
-| Microserviço Front-back - Teste- NestJs/MongoDb  | 100 %  |
-| Microserviço Front-end - Teste - Vue  | 0 %  |
-| Microserviço Back-back - Teste- .Net/MSsql  | 0 %  |
-| Microserviço Front-end - Teste - React  | 0 %  |
-| Microserviço Back-back - Teste- .Net/MsSql  | 0 %  |
-| Microserviço Back-back - Teste- Java/Oracle  | 0 %  |
-
