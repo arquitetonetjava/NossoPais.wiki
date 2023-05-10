@@ -11,7 +11,8 @@
 | Kubernetes  | 0 %  |
 | Kafka  | 0 %  |
 | Identity Solution  | 0 %  |
-| Containers  | 0 %  |
+| Containers front-end  | 0 %  |
+| Containers back-end  | 0 %  |
 | Engenharia de Requisitos  | 0 % |
 
 | Arquitetura de Software | % Concluído |
