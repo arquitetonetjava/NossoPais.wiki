@@ -62,7 +62,8 @@ Então, partindo da situação B:
 	caso fosse aplicada uma tributação regressiva → haveria um deslocamento da Curva de Lorenz para a posição D, mais distante de nossa reta da perfeita igualdade e que representa que houve, nessa sociedade, uma piora na equidade, ou um aumento da desigualdade de renda. 
 	caso fosse aplicada uma tributação proporcional ou neutra → não haveria deslocamento da Curva de Lorenz e ela permaneceria na posição B, representando que não houve, nessa sociedade, nenhuma alteração na distribuição de renda. 
 
-1.3.1 Efeitos anticíclicos dos impostos progressivos 
+### 1.3.1 Efeitos anticíclicos dos impostos progressivos 
+
 Para além de sua característica de redistribuir progressivamente a renda na sociedade, os impostos progressivos possuem também um forte caráter anticíclico, constituindo-se, dentro do marco keynesiano, num instrumento automático de estabilização macroeconômica. De fato, segundo Silva (2001, p. 183):
 
 Em situações de desequilíbrios provocadas por excesso ou escassez de demanda agregada, uma maior progressividade no Imposto sobre a Renda constituirse-ia, dentro das hipóteses Keynesianas, num instrumento automático de estabilização. Se a situação é inflacionária, o imposto progressivo provocaria um aumento da renda nominal, permitindo ao governo acumular superávit orçamentário com o propósito de retirar o excesso de demanda do mercado. Efeito oposto deveria ocorrer no caso de depressão. A queda na receita seria maior que o decréscimo na renda nominal, provocando, indiretamente, um aumento na renda disponível dos indivíduos, que poderia, então, ser utilizada para aumentar o nível de demanda.
