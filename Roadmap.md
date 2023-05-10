@@ -21,8 +21,8 @@
 | Repository Pattern  | 0 %  |
 | IC  | 0 %  |
 | CQRS  | 0 %  |
-| Web Api - .Net  | 0 %  |
-| Engenharia de Requisitos  | 0 %  |
+| xxxxxx  | 0 %  |
+| xxxxxx  | 0 %  |
 
 | Desenvolvimento | % Concluído |
 | ------------------------ | ------------- | 
