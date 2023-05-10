@@ -8,10 +8,10 @@
 | Arquitetura de Soluções / Infra | % Concluído |
 | ------------------------ | ------------- | 
 | Linux  | 0 %  | 
-| Kafka  | 0 %  |
 | Kubernetes  | 0 %  |
+| Kafka  | 0 %  |
 | Identity Solution  | 0 %  |
-| Engenharia de Requisitos  | 0 %  |
+| Containers  | 0 %  |
 | Engenharia de Requisitos  | 0 % |
 
 | Arquitetura de Software | % Concluído |
