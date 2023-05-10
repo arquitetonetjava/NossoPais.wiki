@@ -1,10 +1,6 @@
 ## Casos de Uso
 
-Cadastro de País
-
-Cadastro de Estados
-
-Cadastro de Municípios
+Implementar massa de dados País, Estados e Municípios.
 
 Cadastro de Impostos - (Federal, estadual e municipal)
 
