@@ -33,9 +33,11 @@ Existem duas grandes classes de impostos, que são os tributos diretos e os indi
 A distribuição dos tributos nessas duas categorias é de grande importância dentro da estrutura tributária de um país. Isto porque o peso de cada um dos lados revela a maneira como os indivíduos são atingidos pela tributação. 
 
 Por um lado, quanto maior for a participação relativa dos impostos indiretos na arrecadação total do bolo tributário de um país, maior será a abrangência do imposto e, consequentemente, maior será a capacidade de captação de recursos pelo governo. Isto porque esse tipo de imposto recai predominantemente sobre o consumo de bens e serviços, atingindo indiscriminadamente todos os indivíduos da sociedade. 
+
 Por outro lado, quando os impostos diretos forem os mais representativos, significa que o sistema de tributação está retirando maior volume de recursos das fontes de renda, como lucros, salários, etc. 
 
 Ou seja, dependendo das participações relativas dos tributos diretos e indiretos no total da arrecadação fiscal, o sistema tributário está onerando (penalizando) mais uma camada da população do que outra. No caso de os impostos diretos terem uma participação relativa maior, isto significa que o sistema tributário estaria obtendo mais recursos das camadas de renda mais elevadas da população. 
+
 Como vimos anteriormente, por exemplo, o IRPF – um típico imposto direto – é cobrado em base pessoal, com isenções e alíquotas progressivas, determinadas pelas características pessoais dos contribuintes. Isso garante o atendimento dos princípios da equidade (através do princípio da capacidade de pagamento) e da progressividade. Ou seja, quem pode mais, paga mais.
 
 Já na segunda alternativa, caso os impostos indiretos predominem, as camadas menos privilegiadas da população estarão dando a maior contribuição para o bolo tributário. 
@@ -43,10 +45,13 @@ Já na segunda alternativa, caso os impostos indiretos predominem, as camadas me
 Então, o que se pode concluir é que o peso relativo de cada um dos lados afeta a eficiência do sistema de tributação como um instrumento de correção das desigualdades na distribuição de renda.
 	
 ## 1.3 IMPOSTOS PROGRESSIVOS, REGRESSIVOS E NEUTROS 
+
 A carga fiscal de um país é considerada progressiva quando o percentual do imposto a ser pago aumenta com o aumento no nível da renda e o resultado, após a cobrança dos tributos, gera uma melhor distribuição de renda na sociedade. (já vimos na Unidade 1 que a progressividade é um dos critérios que deveriam ser seguidos a fim de que um sistema fiscal pudesse ser considerado justo). 
 
 Em contrapartida, uma carga fiscal regressiva é aquela cujo percentual do imposto a ser pago diminui com o aumento da renda e o resultado é que, após a tributação, temos uma piora na distribuição de renda (ou seja: uma maior concentração da renda gerada) na sociedade em relação àquela distribuição que seria acarretada caso a tributação não se tivesse realizado. 
+
 Já uma carga fiscal neutra – ou proporcional – é aquela na qual o percentual do imposto a ser pago permanece inalterado independentemente do nível de renda. Nesse caso, não há alteração na distribuição de renda na sociedade. 
+
 Uma forma de verificar os efeitos da carga fiscal sobre a distribuição de renda é através da Curvas de Lorenz, demonstrada na Figura 2.1:
 
 ![](https://github.com/arquitetonetjava/MeuPais/blob/main/Images/1.png)
@@ -54,12 +59,15 @@ Uma forma de verificar os efeitos da carga fiscal sobre a distribuição de rend
 A Curva de Lorenz consiste num gráfico muito utilizado pelos economistas, que procura representar a desigualdade de renda entre os agregados familiares existentes em uma sociedade ou economia. 
 
 Vamos primeiro imaginar uma situação hipotética, em que houvesse uma perfeita igualdade econômica, ou seja, uma situação na qual todos os indivíduos (ou agregados familiares) auferissem a mesma proporção da renda gerada numa determinada economia. 
+
 Para representar graficamente isso, precisaríamos ordenar os agregados familiares (que estão representados no eixo das abscissas – eixo x) e o percentual da renda gerada nessa sociedade (que é representado no eixo das ordenadas – eixo y) que corresponde a cada parcela da população. 
+
 No caso de uma situação de perfeita igualdade na distribuição de renda, teríamos que representar 10% da população correspondendo a 10% da renda, 20% da população correspondendo a 20% da renda, e assim sucessivamente... Então o rendimento estaria equitativamente distribuído e a representação gráfica disso seria uma diagonal – uma linha reta com 45 graus de inclinação. Esta seria a nossa reta da perfeita igualdade. 
+
 Evidentemente sabemos que, nas economias reais, isso nunca ocorre: aos 10% da população mais pobre caberá muito menos que 10% da renda, e os 10% mais ricos obterão muito mais do que 10% da renda gerada na sociedade. Essa representação mais fiel da realidade é a chamada Curva de Lorenz.
 
-
 Na Figura 2.1 acima, temos duas representações da Curva de Lorenz: uma para o ano de 1990 (traçado pontilhado em azul) e outra para 1995 (traçado cheio em azul). A partir do que vimos sobre a definição da curva, podemos agora interpretar esse gráfico, chegando à conclusão de que houve uma piora na distribuição de renda nessa sociedade nesses cinco anos (precisaríamos então averiguar os motivos pelos quais isso aconteceu). 
+
 Para nossos propósitos neste momento – investigar os efeitos da cobrança de tributos sobre a distribuição de renda da sociedade –, vamos utilizar a Figura 2.2 para visualizar melhor os impactos dos impostos progressivos, regressivos e neutros:
 
 ![](https://github.com/arquitetonetjava/MeuPais/blob/main/Images/2.png)
@@ -82,12 +90,15 @@ Para além de sua característica de redistribuir progressivamente a renda na so
 Em situações de desequilíbrios provocadas por excesso ou escassez de demanda agregada, uma maior progressividade no Imposto sobre a Renda constituirse-ia, dentro das hipóteses Keynesianas, num instrumento automático de estabilização. Se a situação é inflacionária, o imposto progressivo provocaria um aumento da renda nominal, permitindo ao governo acumular superávit orçamentário com o propósito de retirar o excesso de demanda do mercado. Efeito oposto deveria ocorrer no caso de depressão. A queda na receita seria maior que o decréscimo na renda nominal, provocando, indiretamente, um aumento na renda disponível dos indivíduos, que poderia, então, ser utilizada para aumentar o nível de demanda.
 
 Se a situação é de excesso de demanda agregada, então existe uma pressão inflacionária em curso (inflação de demanda) e o imposto progressivo permitiria ao governo acumular superávit orçamentário, retirando renda de circulação (ou seja, retirando o excesso de demanda de mercado). 
+
 Vamos ver como isso ocorre através de um exemplo com o IR – nosso exemplo paradigmático e mais representativo dentre os impostos progressivos – nos dois casos possíveis de desequilíbrio macroeconômico:
 
 ### Situação 1
 
 **Período de prosperidade econômica (pressão inflacionária) **
+
 Suponha que a economia de um país esteja atravessando um período de prosperidade e que o salário médio dos contribuintes aumentou de R$ 3.000,00 para R$ 5.000,00. Considere ainda a seguinte tabela progressiva mensal para o cálculo do IR.
+
 ![](https://github.com/arquitetonetjava/MeuPais/blob/main/Images/3.png)
 
 Nosso primeiro passo será calcular o imposto devido e a renda líquida para o salário médio de R$ 3.000,00:
@@ -108,10 +119,13 @@ Renda Líquida do Contribuinte: 5.000 - 500 = 4.500,00
 ### Situação 2
 
 Período de recessão econômica (pressão deflacionária) 
+
 Vamos supor agora a situação inversa: que a economia esteja atravessando um período de crise econômica (recessão) e que o salário médio dos contribuintes tenha caído de R$ 5.000,00 para R$ 3.000,00. Considere a mesma tabela mensal para o cálculo do IR do exemplo anterior. 
 
 Como já fizemos os cálculos para o imposto devido e para a renda líquida média em ambas as situações, não será necessário repeti-los. Nós apenas invertemos a situação: 
+
 1.	No início (antes da crise), o salário médio era de R$ 5.000,00, o imposto devido era R$ 500,00 e a renda líquida do contribuinte, de R$ 4.500,00. 
+
 2.	Com a crise, o salário médio caiu para R$ 3.000,00, o imposto devido para R$100,00 e a renda líquida do contribuinte ficou R$ 2.900,00. 
 
 ## 2 Referências
