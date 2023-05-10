@@ -16,6 +16,7 @@
 
 | Arquitetura de Software | % Concluído |
 | ------------------------ | ------------- | 
+| Micro Front-end  | 0 %  |
 | Arquitetura DDD  | 0 %  | 
 | Repository Pattern  | 0 %  |
 | IC  | 0 %  |
@@ -29,3 +30,4 @@
 | xxxxxx  | 0 %  |
 | xxxxxx  | 0 %  |
 | xxxxxx  | 0 %  |
+
