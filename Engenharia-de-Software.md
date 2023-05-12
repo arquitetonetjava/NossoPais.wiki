@@ -14,8 +14,6 @@ Cadastrar Cidadão
 
 ## Diagrama de Classe
 
-## Qualidade
-
 ## Implementação
 
 ## Testes
