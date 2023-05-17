@@ -12,6 +12,8 @@ Calculo de reajuste de salário
 
 Cadastrar Cidadão
 
+Calculo de Imposto de Renda
+
 ## Diagrama de Classe
 
 ## Implementação
