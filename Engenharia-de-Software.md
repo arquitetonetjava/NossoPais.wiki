@@ -20,8 +20,10 @@ Pré-condições: Funcionário estar logado no sistema e ter permissão para lan
 
 Sequência de Eventos: descrição dos passos da sequência do fluxo principal do caso de uso, explicitando o que o sistema faz. 
 
-1 - Serviço recebe salário do funcionário.
-2 - Serviço converte 
+1. Serviço recebe salário do funcionário.
+2. Serviço retira valor que não é cobrado Imposto de renda.
+3. Serviço verifica montante restante se é maior que 1000 reais.
+4. Serviço verifica montante restante.
 
 
 •	Os passos devem ser numerados.
