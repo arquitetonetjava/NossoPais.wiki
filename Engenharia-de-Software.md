@@ -24,10 +24,8 @@ Sequência de Eventos: descrição dos passos da sequência do fluxo principal d
 2. Serviço retira valor que não é cobrado Imposto de renda .
 3. Serviço verifica montante restante se é maior que 1000 reais e taxa 10 por cento sobre o valor.
 4. Serviço verifica montante restante e taxa 20 por centro sobre o valor restante.
+5. Serviço soma os impostos dos passos 3 e 4 e retorna o valor do imposto.
 
-
-•	Os passos devem ser numerados.
-•	Cada passo deve explicitar o sujeito da ação, se ator ou sistema.
 
 Pós-condições: condições que devem ser verdadeiras após a execução do caso de uso. Exemplo: nova conta corrente criada.
 
