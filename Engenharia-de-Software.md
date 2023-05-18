@@ -148,7 +148,9 @@ Para o preenchimento do padrão de descrição de caso de uso, os seguintes pass
 •	Descrever os fluxos dos caminhos alternativos, se um detalhamento for necessário;
 •	Identificar os passos do caso de uso que possa partes comuns em outros casos de uso e transformá-los em casos de uso para inclusão (Inclusões).
 
+Cadastro de Empresas
 
+Cadastro de Cargos
 
 Implementar massa de dados País, Estados e Municípios.
 
