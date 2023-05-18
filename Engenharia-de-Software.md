@@ -6,19 +6,24 @@ Micro Front-End (Angular, React, Vue)
 
 ### Caso de Uso Calculo de Imposto de Renda
 
-Identificador do Caso de Uso: Identificador numérico, para facilitar a referência a um caso de uso.
+Identificador do Caso de Uso: 1
 
 Nome: Calculo de Imposto de Renda
 
-Descrição: uma breve descrição do caso de uso, identificando seu objetivo. Pode-se usar a descrição sucinta elaborada na seção 4.
+Descrição: Serviço para cálculo de imposto de renda.
 
-Evento Iniciador: nome do evento que inicia a execução do caso de uso, identificado na seção 4. Exemplo: solicitação de pagamento da conta.
+Evento Iniciador: Folha de Pagamento.
 
-Atores: agentes externos participantes do caso de uso, identificados na seção 4, com uma breve descrição, se for necessária. Pode-se usar a descrição sucinta elaborada na seção 3. Exemplo: funcionário do banco.
+Atores: Funcionário(a) Recursos Humanos, Gestão de Pessoas, etc.
 
-Pré-condições: condições que permitem iniciar a execução do caso de uso. Exemplo: funcionário do banco autenticado no sistema; se não estiver autenticado, ele não tem permissão de usar o sistema.
+Pré-condições: Funcionário estar logado no sistema e ter permissão para lançar a folha de pagamento dos funcionários.
 
 Sequência de Eventos: descrição dos passos da sequência do fluxo principal do caso de uso, explicitando o que o sistema faz. 
+
+1 - Serviço recebe salário do funcionário.
+2 - Serviço converte 
+
+
 •	Os passos devem ser numerados.
 •	Cada passo deve explicitar o sujeito da ação, se ator ou sistema.
 
