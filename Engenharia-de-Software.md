@@ -57,6 +57,11 @@ Para o preenchimento do padrão de descrição de caso de uso, os seguintes pass
 
 
 
+### Cadastro de Empresas
+
+### Cadastro de Cargos
+
+
 ### Calculo de reajuste de salário
 
 Identificador do Caso de Uso: 2
@@ -147,10 +152,6 @@ Para o preenchimento do padrão de descrição de caso de uso, os seguintes pass
 •	Anotar o passo no fluxo principal em que ocorre cada extensão e as condições que levam para o fluxo alternativo;
 •	Descrever os fluxos dos caminhos alternativos, se um detalhamento for necessário;
 •	Identificar os passos do caso de uso que possa partes comuns em outros casos de uso e transformá-los em casos de uso para inclusão (Inclusões).
-
-Cadastro de Empresas
-
-Cadastro de Cargos
 
 Implementar massa de dados País, Estados e Municípios.
 
