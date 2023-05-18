@@ -18,11 +18,11 @@ Nome: Cadastrar Cidadão
 
 Descrição: Serviço para cadastro de cidadãos.
 
-Evento Iniciador: Ter nascido ou ter vindo de outra origem.
+Evento Iniciador: Ter nascido no país ou ter vindo de outra nacionalidade.
 
 Atores: Funcionário(a) Recursos Humanos ou Gestão de Pessoas.
 
-Pré-condições: Funcionário estar logado no sistema e ter permissão para lançar a folha de pagamento dos funcionários.
+Pré-condições: Funcionário estar logado no sistema e ter permissão para cadastrar cidadões.
 
 Sequência de Eventos: descrição dos passos da sequência do fluxo principal do caso de uso, explicitando o que o sistema faz. 
 
