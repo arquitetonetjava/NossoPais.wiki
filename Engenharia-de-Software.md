@@ -14,7 +14,7 @@ Descrição: Serviço para cálculo de imposto de renda.
 
 Evento Iniciador: Folha de Pagamento.
 
-Atores: Funcionário(a) Recursos Humanos, Gestão de Pessoas, etc.
+Atores: Funcionário(a) Recursos Humanos ou Gestão de Pessoas.
 
 Pré-condições: Funcionário estar logado no sistema e ter permissão para lançar a folha de pagamento dos funcionários.
 
