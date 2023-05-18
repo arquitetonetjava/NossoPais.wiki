@@ -8,16 +8,17 @@ Pagina principal em Angular. Componentes em React e Vue.
 
 ## Casos de Uso
 
+
 ### Cadastrar Cidadão
 
 
 Identificador do Caso de Uso: 1
 
-Nome: Calculo de Imposto de Renda
+Nome: Cadastrar Cidadão
 
-Descrição: Serviço para cálculo de imposto de renda.
+Descrição: Serviço para cadastro de cidadãos.
 
-Evento Iniciador: Folha de Pagamento.
+Evento Iniciador: Ter nascido ou ter vindo de outra origem.
 
 Atores: Funcionário(a) Recursos Humanos ou Gestão de Pessoas.
 
