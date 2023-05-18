@@ -4,11 +4,11 @@ Micro Front-End (Angular, React, Vue)
 
 ## Casos de Uso
 
-Caso de Uso - 1
+### Caso de Uso Calculo de Imposto de Renda
 
 Identificador do Caso de Uso: Identificador numérico, para facilitar a referência a um caso de uso.
 
-Nome: um nome que identifica a atividade realizada pelo caso de uso; deve ser da forma verbo (ou substantivo que mostra uma ação) e o objeto. Exemplo: pagar conta ou pagamento da conta. O nome deve ser o mesmo do Diagrama de Casos de Uso.
+Nome: Calculo de Imposto de Renda
 
 Descrição: uma breve descrição do caso de uso, identificando seu objetivo. Pode-se usar a descrição sucinta elaborada na seção 4.
 
