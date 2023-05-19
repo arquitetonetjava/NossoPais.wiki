@@ -11,7 +11,7 @@ fig 1. Casos de Uso Geral do Sistema
 
 2.Descrição do Sistema
 
-O Sistema do Governo consiste em demonstrar uma parte do curso de MBA Em Engenharia de Software da Universidade de São Paulo - PECE/POLI e MBA em Arquitetura de Soluções - FIAP, para demonstrar como encurtar o "Canyon" que existe entre a área de Negócios e a área de Tecnologia da Informação para realizar o Levantamento das Informações até a Implantação do Software.
+O Sistema do Governo consiste em demonstrar uma parte do curso de **MBA Em Engenharia de Software da Universidade de São Paulo - PECE/POLI** e **MBA em Arquitetura de Soluções - FIAP**, para demonstrar como encurtar o "Canyon" que existe entre a área de Negócios e a área de Tecnologia da Informação para realizar o Levantamento das Informações até a Implantação do Software.
 
 O Sistema conta com o Cadastro do Cidadão, que acabou de nascer ou então está vindo de outros países extrangeiros.
 
