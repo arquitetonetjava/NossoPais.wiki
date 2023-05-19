@@ -4,9 +4,10 @@ Ao iniciar um projeto de software, uma parte crucial das primeiras etapas é a e
 
 ### 1.1	Objetivo
 
-Esse documento tem por objetivo trazer um exemplo de trabalho com arquitetura distribuída - O Sistema do Governo. O documento é feito com base no conteúdo de um livro de Administração Pública.
+Esse documento tem por objetivo trazer um exemplo de trabalho com arquitetura distribuída - O Sistema do Governo. O documento é feito com base no conteúdo de um livro de Administração Pública. 
 
 ![](https://github.com/arquitetonetjava/NossoPais/blob/main/Images/Use%20Case.drawio.png)
+Casos de Uso Geral do Sistema
 
 2.Descrição do Sistema
 
