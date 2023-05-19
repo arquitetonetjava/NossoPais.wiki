@@ -8,12 +8,11 @@ Esse documento tem por objetivo trazer um exemplo de trabalho com arquitetura di
 
 2.Descrição do Sistema
 
-O Sistema do Governo consiste em demonstrar o gargalo que existe hoje entre levantamentos de requisitos junto ao cliente até a implantação do software. Utilizando arquitetura distribuída.
+O Sistema do Governo consiste em demonstrar como contornar o gargalo que existe hoje desde o levantamentos de requisitos junto ao cliente até a implantação do software. 
+
+O Sistema do Governo consiste em demonstrar uma parte do curso de MBA Em Engenharia de Software da Universidade de São Paulo - PECE/POLI e Arquitetura de Soluções da FIAP, para demonstrar como encurtar o "Canyon" que existe entre a área de Negócios e a área de Tecnologia da Informação para realizar o Levantamento das Informações até a Implantação do Software.
 
 
-O Sistema Virtual de Leilões consiste em proporcinar aos clientes (compradores/ vendedores) participar de leilões virtuais para comprarem produtos/ lotes de produtos, assim como venderem seus produtos através dos leilões virtuais. 
-
-Os mesmos, respectivamente, indicando a preferência por uma das modalidades de leilão dispostas no sistema, poderão dispor os produtos/ lotes à venda nos leilões bem como arrematar produtos/ lotes em leilões abertos no sistema. 
 
 Ao término do tempo do leilão aberto, de acordo com o seu tipo, o sistema detectará o vencedor de acordo com os lances dados pelo participantes e a modalidade do leilão. O comprador que for o vencedor do leilão, tendo depositado o valor suficiente para arrematar o produto/ lote, informará ao sistema sobre o recebimento e a satisfação pelo que foi arrematado. 
 
