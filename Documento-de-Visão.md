@@ -1,8 +1,8 @@
-1.Introdução
+### 1.Introdução
 
 Ao iniciar um projeto de software, uma parte crucial das primeiras etapas é a elicitação dos requisitos, ou seja, o levantamento das necessidades dos clientes (usuários e stakeholders*), em sua atividade de negócio, para desenvolver um software com recursos mais satisfatórios/ convenientes para suportar as atividades (baseadas nessas necessidades) dos seus futuros usuários, assim como indivíduos que serão afetados por esse. Posteriomente, ver como funciona essas atividades dá uma melhor visão de como os recursos do software se comportarão, uma vez que estes têm que suportá-las. Nessa fase, utilizando – se dos Casos de Uso para descrever as funções do sistema, ajuda no entendimento das ações que o sistema executará, as quais remetem às necessidades e atividades dos clientes.
 
-1.1	Objetivo
+### 1.1	Objetivo
 
 Esse documento tem por objetivo trazer um exemplo de trabalho com arquitetura distribuída - O Sistema do Governo. O documento é feito com base no conteúdo de um livro de Administração Pública. Os seguintes documentos dão a suporte esse documento, os quais são referentes à Elicitação de requisitos: Levantamento de requisitos e Documento da Visão (vide o tópico Referência).
 
