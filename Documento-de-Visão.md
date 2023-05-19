@@ -6,7 +6,7 @@ Ao iniciar um projeto de software, uma parte crucial das primeiras etapas é a e
 
 Esse documento tem por objetivo trazer um exemplo de trabalho com arquitetura distribuída - O Sistema do Governo. O documento é feito com base no conteúdo de um livro de Administração Pública. Os seguintes documentos dão a suporte esse documento, os quais são referentes à Elicitação de requisitos: Levantamento de requisitos e Documento da Visão (vide o tópico Referência).
 
-2.	Descrição do Sistema
+2.Descrição do Sistema
 
 O Sistema do Governo consiste em demonstrar o gargalo que existe hoje entre levantamentos de requisitos junto ao cliente até a implantação do software. Utilizando arquitetura distribuída.
 
@@ -19,7 +19,7 @@ Ao término do tempo do leilão aberto, de acordo com o seu tipo, o sistema dete
 
 Após informado, o sistema libera o pagamento do valor ao vendedor, sendo retido 2 % desse valor para pagamento dos serviços utilizados do sistema.
  
-3.	Diagramas de Caso de Uso
+3.Diagramas de Caso de Uso
 
 De acordo com a descrição do Sistema de Leilões Virtual, os atores envolvidos nesse contexto são:
 
@@ -62,7 +62,7 @@ A Figura 1 apresenta o Diagrama de caso de uso do Sistema Virtual de Leilões.
  
 Figura 1 - Diagrama de caso de uso do Sistema Virtual de Leilões.
  
-4.	Descrição dos Atores
+4.Descrição dos Atores
 
 Conforme consta no Documento da Visão, os atores que atuam sobre o sistema estão descritos na tabela . No sistema o ator, denominado genericamente Cliente, ou seja, o indivíduo que é o usuário do sistema, pode assumir 2 perfis: Comprador e Vendedor. Na Tabela 1 baseada no Documento da Visão, estão descritos os atores e a descrição sobre os mesmos. 
 
@@ -88,11 +88,11 @@ Relógio	Controla o tempo para enviar notificações	•	Envia notificações
 Tabela 1 - Descrição dos atores
 Faltou a seção 4 da Descrição Sucinta de Casos de Uso (ver Instruções para Elaboração do Modelo de Casos de Uso.
  
-5.	Descrição de Casos de Uso
+5.Descrição de Casos de Uso
 
 Nesse tópico é detalhado os casos de uso:
 
-5.1	Cadastrar Cliente
+5.1 Cadastrar Cliente
 
 Descrição: Sua finalidade é descrever o registro de cliente no sistema de acordo com o perfil (Comprador, Vendedor). Atendendo às pré-condições, o cadastro do cliente é validado e confirmado.
 Evento inicializador: Solicitar de cadastro de cliente.
@@ -111,7 +111,7 @@ Extensão:
 1.	Cliente não forneceu todas as informações requeridas (passo 4). Vai para o passo 3 da Sequência de Eventos.
 Pós-condição: Cliente cadastrado.
  
-5.2	Aprovar Cadastro Cliente
+5.2 Aprovar Cadastro Cliente
 Descrição: Sua finalidade é aprovar o cadastro do cliente mediante a confirmação pelo banco de que o valor foi depositado pelo cliente.
 Evento inicializador: Solicitar notificação de transferência. 
 Atores: Banco.
@@ -133,7 +133,7 @@ Extensão:
 
 Pós-condição: Cadastro aprovado.
 
-5.3	Cadastrar Leilão
+5.3  Cadastrar Leilão
 Descrição: Finalidade é cadastrar leilão no sistema.
 Evento inicializador: Cadastrar novo leilão.
 Atores: Vendedor.
