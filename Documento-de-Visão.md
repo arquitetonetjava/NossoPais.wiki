@@ -6,6 +6,8 @@ Ao iniciar um projeto de software, uma parte crucial das primeiras etapas é a e
 
 Esse documento tem por objetivo trazer um exemplo de trabalho com arquitetura distribuída - O Sistema do Governo. O documento é feito com base no conteúdo de um livro de Administração Pública.
 
+![](https://github.com/arquitetonetjava/NossoPais/blob/main/Images/Use%20Case.drawio.png)
+
 2.Descrição do Sistema
 
 O Sistema do Governo consiste em demonstrar como contornar o gargalo que existe hoje desde o levantamentos de requisitos junto ao cliente até a implantação do software. 
