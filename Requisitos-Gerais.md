@@ -46,7 +46,7 @@ Então, o que se pode concluir é que o peso relativo de cada um dos lados afeta
 	
 ## 1.3 IMPOSTOS PROGRESSIVOS, REGRESSIVOS E NEUTROS 
 
-A carga fiscal de um país é considerada progressiva quando o percentual do imposto a ser pago aumenta com o aumento no nível da renda e o resultado, após a cobrança dos tributos, gera uma melhor distribuição de renda na sociedade. (já vimos na Unidade 1 que a progressividade é um dos critérios que deveriam ser seguidos a fim de que um sistema fiscal pudesse ser considerado justo). 
+A carga fiscal de um país é considerada progressiva quando o percentual do imposto a ser pago aumenta com o aumento no nível da renda e o resultado, após a cobrança dos tributos, gera uma melhor distribuição de renda na sociedade.
 
 Em contrapartida, uma carga fiscal regressiva é aquela cujo percentual do imposto a ser pago diminui com o aumento da renda e o resultado é que, após a tributação, temos uma piora na distribuição de renda (ou seja: uma maior concentração da renda gerada) na sociedade em relação àquela distribuição que seria acarretada caso a tributação não se tivesse realizado. 
 
