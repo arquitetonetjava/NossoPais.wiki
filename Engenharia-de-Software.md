@@ -57,12 +57,13 @@ Para o preenchimento do padrão de descrição de caso de uso, os seguintes pass
 
 
 
-### Cadastro de Empresas
+### Cadastrar Empresas
 
-### Cadastro de Cargos
+### Cadastrar Cargos
 
+### Lançar Folha de Pagamento
 
-### Calculo de reajuste de salário
+### Calcular Imposto de Renda
 
 Identificador do Caso de Uso: 2
 
