@@ -1,11 +1,17 @@
 1.	Introdução
+
 Ao iniciar um projeto de software, uma parte crucial das primeiras etapas é a elicitação dos requisitos, ou seja, o levantamento das necessidades dos clientes (usuários e stakeholders*), em sua atividade de negócio, para desenvolver um software com recursos mais satisfatórios/ convenientes para suportar as atividades (baseadas nessas necessidades) dos seus futuros usuários, assim como indivíduos que serão afetados por esse. Posteriomente, ver como funciona essas atividades dá uma melhor visão de como os recursos do software se comportarão, uma vez que estes têm que suportá-las. Nessa fase, utilizando – se dos Casos de Uso para descrever as funções do sistema, ajuda no entendimento das ações que o sistema executará, as quais remetem às necessidades e atividades dos clientes.
+
 1.1	Objetivo
+
 Esse documento tem por objetivo complementar a atividade proposta pelo curso, que consiste no Projeto Integrado – o Sistema Virtual de Leilões. O documento é feito com base no conteúdo sobre Modelo de Caso de Uso apresentado em sala de aula. Os seguintes documentos dão a suporte esse documento, os quais são referentes à Elicitação de requisitos: Levantamento de requisitos e Documento da Visão (vide o tópico Referência).
+
 2.	Descrição do Sistema
+
 O Sistema Virtual de Leilões consiste em proporcinar aos clientes (compradores/ vendedores) participar de leilões virtuais para comprarem produtos/ lotes de produtos, assim como venderem seus produtos através dos leilões virtuais. Os mesmos, respectivamente, indicando a preferência por uma das modalidades de leilão dispostas no sistema, poderão dispor os produtos/ lotes à venda nos leilões bem como arrematar produtos/ lotes em leilões abertos no sistema. Ao término do tempo do leilão aberto, de acordo com o seu tipo, o sistema detectará o vencedor de acordo com os lances dados pelo participantes e a modalidade do leilão. O comprador que for o vencedor do leilão, tendo depositado o valor suficiente para arrematar o produto/ lote, informará ao sistema sobre o recebimento e a satisfação pelo que foi arrematado. Após informado, o sistema libera o pagamento do valor ao vendedor, sendo retido 2 % desse valor para pagamento dos serviços utilizados do sistema.
  
 3.	Diagramas de Caso de Uso
+
 De acordo com a descrição do Sistema de Leilões Virtual, os atores envolvidos nesse contexto são:
 
 •	Comprador
@@ -48,6 +54,7 @@ A Figura 1 apresenta o Diagrama de caso de uso do Sistema Virtual de Leilões.
 Figura 1 - Diagrama de caso de uso do Sistema Virtual de Leilões.
  
 4.	Descrição dos Atores
+
 Conforme consta no Documento da Visão, os atores que atuam sobre o sistema estão descritos na tabela . No sistema o ator, denominado genericamente Cliente, ou seja, o indivíduo que é o usuário do sistema, pode assumir 2 perfis: Comprador e Vendedor. Na Tabela 1 baseada no Documento da Visão, estão descritos os atores e a descrição sobre os mesmos. 
 
 Atores	Descrição	Características
@@ -73,7 +80,9 @@ Tabela 1 - Descrição dos atores
 Faltou a seção 4 da Descrição Sucinta de Casos de Uso (ver Instruções para Elaboração do Modelo de Casos de Uso.
  
 5.	Descrição de Casos de Uso
+
 Nesse tópico é detalhado os casos de uso:
+
 5.1	Cadastrar Cliente
 
 Descrição: Sua finalidade é descrever o registro de cliente no sistema de acordo com o perfil (Comprador, Vendedor). Atendendo às pré-condições, o cadastro do cliente é validado e confirmado.
@@ -373,6 +382,7 @@ Pós-condição: Recebimento registrado.
 
 
 5.14	Registrar depósito na conta leilão
+
 Descrição: Este caso de uso tem como finalidade registrar depósitos na conta do leilão.
 Evento inicializador: Cliente efetua depósito
 Atores: Cliente, Banco
