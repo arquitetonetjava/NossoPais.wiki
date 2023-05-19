@@ -4,7 +4,7 @@ Ao iniciar um projeto de software, uma parte crucial das primeiras etapas é a e
 
 ### 1.1	Objetivo
 
-Esse documento tem por objetivo trazer um exemplo de trabalho com arquitetura distribuída - O Sistema do Governo. O documento é feito com base no conteúdo de um livro de Administração Pública. Os seguintes documentos dão a suporte esse documento, os quais são referentes à Elicitação de requisitos: Levantamento de requisitos e Documento da Visão (vide o tópico Referência).
+Esse documento tem por objetivo trazer um exemplo de trabalho com arquitetura distribuída - O Sistema do Governo. O documento é feito com base no conteúdo de um livro de Administração Pública.
 
 2.Descrição do Sistema
 
