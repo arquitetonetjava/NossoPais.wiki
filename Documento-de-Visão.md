@@ -1,4 +1,4 @@
-### 1.Introdução
+## 1.Introdução
 
 Ao iniciar um projeto de software, uma parte crucial das primeiras etapas é a elicitação dos requisitos, ou seja, o levantamento das necessidades dos clientes (usuários e stakeholders*), em sua atividade de negócio, para desenvolver um software com recursos mais satisfatórios/ convenientes para suportar as atividades (baseadas nessas necessidades) dos seus futuros usuários, assim como indivíduos que serão afetados por esse. Posteriomente, ver como funciona essas atividades dá uma melhor visão de como os recursos do software se comportarão, uma vez que estes têm que suportá-las. Nessa fase, utilizando – se dos Casos de Uso para descrever as funções do sistema, ajuda no entendimento das ações que o sistema executará, as quais remetem às necessidades e atividades dos clientes.
 
@@ -9,7 +9,8 @@ Esse documento tem por objetivo trazer um exemplo de trabalho com arquitetura di
 ![](https://github.com/arquitetonetjava/NossoPais/blob/main/Images/Use%20Case.drawio.png)
 fig 1. Casos de Uso Geral do Sistema
 
-2.Descrição do Sistema
+
+## 2.Descrição do Sistema
 
 O Sistema do Governo consiste em demonstrar uma parte do curso de **MBA de Engenharia em Software da Universidade de São Paulo - PECE/POLI** e **MBA em Arquitetura de Soluções - FIAP**, para demonstrar como encurtar o "Canyon" que existe entre a área de Negócios e a área de Tecnologia da Informação para realizar o Levantamento das Informações até a Implantação do Software.
 
