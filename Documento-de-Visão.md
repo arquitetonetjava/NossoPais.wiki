@@ -78,7 +78,7 @@ Nesse tópico é detalhado os casos de uso:
 
 ### Cadastrar Cidadão
 
-Identificador do Caso de Uso: 1
+Identificador do Caso de Uso: 2
 
 Nome: Cadastrar Cidadão
 
