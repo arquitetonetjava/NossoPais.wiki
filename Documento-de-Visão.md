@@ -34,17 +34,17 @@ De acordo com a descrição do Sistema do Governo, os atores envolvidos nesse co
 
 O sistema deve apresentar as seguintes características que atendem às necessidades dos atores, maiores detalhes entre relação entre features e casos de uso na tabela 2 está detalhado.
 
-1 	Autenticar no sistema
+1. Autenticar no sistema
 
-2 	Cadastrar Cidadão(Cidadão, Funcionário Público, Empreendedor, Funcionário)
+2. Cadastrar Cidadão(Cidadão, Funcionário Público, Empreendedor, Funcionário)
 
-4	Cadastrar Empresa
+3. Cadastrar Empresa
 
-5	Empregar Cidadão
+4. Empregar Cidadão
 
-6       Cadastrar Cargos
+5. Cadastrar Cargos
 
-7       Lançar Folha de Pagamento
+6. Lançar Folha de Pagamento
 
 
  
