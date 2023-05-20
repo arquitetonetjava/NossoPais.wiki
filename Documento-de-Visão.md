@@ -58,9 +58,21 @@ Conforme consta no Documento da Visão, os atores que atuam sobre o sistema est�
 
 Tabela 1 - Descrição dos atores
 
-**Faltou a seção 4 da Descrição Sucinta de Casos de Uso (ver Instruções para Elaboração do Modelo de Casos de Uso.**
+Descrição sussinta dos casos de uso:
+1. Autenticar no sistema -> Responsável para verificar que tipo de Cidadão está autenticando e verificar sua autenticidade.
+
+2. Cadastrar Cidadão(Cidadão, Funcionário Público, Empreendedor, Funcionário) -> Responsável por fazer todas as tarefas relacionadas ao cidadão (Buscar Cidadãos, Editar, Atulizar e Excluir).
+
+3. Cadastrar Empresa -> Responsável por fazer todas as tarefas relacionadas ao cidadão (Buscar Cidadãos, Editar, Atulizar e Excluir).
+
+4. Empregar Cidadão -> Responsável por tornar o cidadão um funcionário.
+
+5. Cadastrar Cargos -> Responsável por fazer todas as tarefas relacionadas aos cargos (Buscar Cidadãos, Editar, Atulizar e Excluir).
+
+6. Lançar Folha de Pagamento -> Responsável por fazer todas as tarefas relacionadas ao pagamento do funcionário.
  
-5.Descrição de Casos de Uso
+
+## 5.Descrição de Casos de Uso
 
 Nesse tópico é detalhado os casos de uso:
 
