@@ -30,7 +30,7 @@ De acordo com a descrição do Sistema do Governo, os atores envolvidos nesse co
 
 O sistema deve apresentar as seguintes características que atendem às necessidades dos atores, maiores detalhes entre relação entre features e casos de uso na tabela 2 está detalhado.
 
-1 	Autenticar no sistema	
+1 	Autenticar no sistema
 2 	Cadastrar Cidadão(Cidadão, Funcionário Público, Empreendedor, Funcionário)
 4	Consultar histórico de cliente
 5	Cadastrar leilão
