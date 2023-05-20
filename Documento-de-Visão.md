@@ -22,8 +22,6 @@ O Cidadão Cadastrado pode se tornar empreendedor, constituindo uma empresa. Por
 
 De acordo com a descrição do Sistema do Governo, os atores envolvidos nesse contexto são:
 
-•	Cidadão
-
 •	Funcionário Público
 
 •	Empreeendedor
@@ -51,6 +49,10 @@ O sistema deve apresentar as seguintes características que atendem às necessid
 
 Conforme consta no Documento da Visão, os atores que atuam sobre o sistema estão descritos na tabela . No sistema o ator, denominado genericamente Cidadão, ou seja, o indivíduo que é usuário do sistema, pode assumir 3 perfis: Funcionário Publico, Funcionário e Empreendedor. Na Tabela 1 baseada no Documento da Visão, estão descritos os atores e a descrição sobre os mesmos. 
 
+| Atores	  | Descrição | Características |
+| ------------- | ------------- | ------------- |
+| Funcionário Público | Usuário que usará o sistema para cadastrar cidadões e empresas | * Se autentica * Cadastra Cidadãos * Cadastra Empresas |
+| Funcionário Público | Usuário que usará o sistema para cadastrar cidadões e empresas | * Se autentica * Cadastra Cidadãos * Cadastra Empresas |
 
 
 
