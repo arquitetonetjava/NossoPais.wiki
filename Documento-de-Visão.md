@@ -53,7 +53,7 @@ Conforme consta no Documento da Visão, os atores que atuam sobre o sistema est�
 | ------------- | ------------- | ------------- |
 | Funcionário Público | Usuário que usará o sistema para cadastrar cidadões e empresas | * Se autentica * Cadastra Cidadãos * Cadastra Empresas |
 | Funcionário | O funcionário do departamento de RH ou de Gestão de Pessoas podem cadastrar Funcionários e Lançar folhas | * Se autentica * Cadastra Funcionário * Lança Folhas de Pagamento |
-| Funcionário Público | Usuário que usará o sistema para cadastrar cidadões e empresas | * Se autentica * Cadastra Cidadãos * Cadastra Empresas |
+| Empresário | Usuário que usará o sistema para Cadastrar Funcionários | * Se autentica * Cadastra Funcionários |
 
 
 
