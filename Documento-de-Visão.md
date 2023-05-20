@@ -29,32 +29,12 @@ De acordo com a descrição do Sistema do Governo, os atores envolvidos nesse co
 •	Administrador
 
 O sistema deve apresentar as seguintes características que atendem às necessidades dos atores, maiores detalhes entre relação entre features e casos de uso na tabela 2 está detalhado.
+
 1 	Autenticar no sistema	
-2 	Cadastrar cliente (comprador ou vendedor)	
-3	Aprovar cadastro do cliente
+2 	Cadastrar Cidadão(Cidadão, Funcionário Público, Empreendedor, Funcionário)
 4	Consultar histórico de cliente
 5	Cadastrar leilão
-6	Cadastrar lote
-7	Abrir leilão
-8	Consultar tipo de leilão
-9	Registrar lance
-10	Listar lances
-11	Cancelar lance
-12	Encerrar leilão
-13	Registrar satisfação da compra			
-14	Depositar na conta do cliente	
-15	Confirmar depósito na conta do cliente
-16	Retirar da conta do cliente
-17	Registrar devolução da compra	
-18	Registrar recebimento da devolução	
-19	Gerar relatório
-20	Integração com bancos
-21	Casos de uso do administrador
-22	Requisitos de segurança
-23	Requisito de usabilidade
-24	Equipamento para acesso
-25	Enviar notificação durante o leilão
-26	Requisito de tolerância a falhas
+
 
  
 A Figura 1 apresenta o Diagrama de caso de uso do Sistema Virtual de Leilões.
