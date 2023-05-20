@@ -69,7 +69,7 @@ Descrição sussinta dos casos de uso:
 
 5. Cadastrar Cargos -> Responsável por fazer todas as tarefas relacionadas aos cargos (Buscar Cidadãos, Editar, Atulizar e Excluir).
 
-6. Lançar Folha de Pagamento -> Responsável por fazer todas as tarefas relacionadas ao pagamento do funcionário.
+6. Lançar Folha de Pagamento -> Responsável por fazer todas as tarefas relacionadas à folha de pagamento do funcionário.
  
 
 ## 5.Descrição de Casos de Uso
