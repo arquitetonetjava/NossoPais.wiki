@@ -54,30 +54,9 @@ Conforme consta no Documento da Visão, os atores que atuam sobre o sistema est�
 | Funcionário Público | Usuário que usará o sistema para cadastrar cidadões e empresas | * Se autentica * Cadastra Cidadãos * Cadastra Empresas |
 | Funcionário | O funcionário do departamento de RH ou de Gestão de Pessoas podem cadastrar Funcionários e Lançar folhas | * Se autentica * Cadastra Funcionário * Lança Folhas de Pagamento |
 | Empresário | Usuário que usará o sistema para Cadastrar Funcionários | * Se autentica * Cadastra Funcionários |
-
-
-
-Atores	Descrição	Características
-
-Vendedor	Usuário que usará o sistema para vender produtos em um leilão	•	Efeuta cadastro
-•	Se autentica
-•	Efetua depósito
-•	Consulta leilões
-Comprador	Usuário que usará o sistema para adquirir produtos em um leilão	•	Efeuta cadastro
-•	Se autentica
-•	Cadastra lote
-•	Confirma devolução
-
-Leiloeiro	Usuário que usará o sistema para intervir entre a compra e a venda
-•	Cadastra leilões
-•	Inicia leilões
-Administrador	Usuário que utilizará o sistema para administrar e controlar o sistema e suas informações
-•	Administra informações, usuários e funcionalidades
-
-Banco	O banco confirma ao sistema depósitos e retiradas	•	Confirma depósito
-Relógio	Controla o tempo para enviar notificações	•	Envia notificações
 Tabela 1 - Descrição dos atores
-Faltou a seção 4 da Descrição Sucinta de Casos de Uso (ver Instruções para Elaboração do Modelo de Casos de Uso.
+
+**Faltou a seção 4 da Descrição Sucinta de Casos de Uso (ver Instruções para Elaboração do Modelo de Casos de Uso.**
  
 5.Descrição de Casos de Uso
 
