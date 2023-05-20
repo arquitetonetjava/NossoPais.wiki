@@ -46,7 +46,8 @@ O sistema deve apresentar as seguintes características que atendem às necessid
 
 6. Lançar Folha de Pagamento
 
-4. Descrição dos Atores
+
+## 4. Descrição dos Atores
 
 Conforme consta no Documento da Visão, os atores que atuam sobre o sistema estão descritos na tabela . No sistema o ator, denominado genericamente Cliente, ou seja, o indivíduo que é o usuário do sistema, pode assumir 2 perfis: Comprador e Vendedor. Na Tabela 1 baseada no Documento da Visão, estão descritos os atores e a descrição sobre os mesmos. 
 
