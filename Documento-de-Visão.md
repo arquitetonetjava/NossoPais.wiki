@@ -4,7 +4,7 @@ Ao iniciar um projeto de software, uma parte crucial das primeiras etapas é a e
 
 ### 1.1	Objetivo
 
-Esse documento tem por objetivo trazer um exemplo de trabalho com arquitetura distribuída - O Sistema do Governo. O documento é feito com base no conteúdo de um livro de Administração Pública. 
+Esse documento tem por objetivo trazer um exemplo de trabalho com arquitetura distribuída - O Sistema do Governo. O documento é feito com base no conteúdo de um livro de Administração Pública.
 
 ![](https://github.com/arquitetonetjava/NossoPais/blob/main/Images/Use%20Case.drawio.png)
 fig 1. Casos de Uso Geral do Sistema
@@ -13,7 +13,7 @@ fig 1. Casos de Uso Geral do Sistema
 
 O Sistema do Governo consiste em demonstrar uma parte do curso de **MBA de Engenharia em Software da Universidade de São Paulo - PECE/POLI** e **MBA em Arquitetura de Soluções - FIAP**, para demonstrar como encurtar o "Canyon" que existe entre a área de Negócios e a área de Tecnologia da Informação para realizar o Levantamento das Informações até a Implantação do Software.
 
-O Sistema Cadastra novos Cidadões, que acabaram de nascer ou então estam vindo de outro paíse para se residir no país ou passar algum tempo.
+O Sistema Cadastra novos Cidadões, que acabaram de nascer ou então estam vindo de outro paíse para se residir no país ou passar algum tempo de passeio.
 
 O Cidadão Cadastrado pode se tornar empreendedor e abrir uma empresa.
 
