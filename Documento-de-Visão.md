@@ -16,7 +16,7 @@ O Sistema do Governo consiste em demonstrar uma parte do curso de **MBA de Engen
 
 O Sistema Cadastra novos Cidadões, que acabaram de nascer ou então estam vindo de outro paíse para se residir no país ou passar algum tempo à passeio.
 
-O Cidadão Cadastrado pode se tornar empreendedor, constituindo uma empresa. Por sua vez sua empresa contrata outros cidadões para então se tornarem funcionários da empresa. A partir do momento que se tornam funcionários, cada um tem seu cargo e departamento, seus hard e soft skills, pertinentes a cada cargo. E temos nossas recompensas e entre elas uma é o salário. Mas todo cidadão tem seus impostos para contribuição da gestão do Estado. Para que ele nos governe, para que ele tome as melhores decisões para nos levar adiante ao progresso. Somos taxados de diversas formas... Temos impostos em diversos âmbitos, mas neste software focaremos no Imposto de Renda sob a folha de pagamento do funcionário.
+O Cidadão Cadastrado pode se tornar empreendedor, constituindo uma empresa. Por sua vez sua empresa contrata outros cidadões para então se tornarem funcionários da empresa. A partir do momento que se tornam funcionários, cada um tem seu cargo e departamento, seus hard e soft skills, pertinentes a cada cargo. E temos nossas recompensas e entre elas uma é o salário. Mas essa recompensa não é um mar de rosas! todo cidadão tem seus impostos para contribuição da gestão do Estado. Para que ele nos **GOVERNE**, para que ele tome as melhores decisões para nos levar adiante ao progresso. Somos taxados de diversas formas... Temos impostos em diversos âmbitos, mas neste software focaremos no Imposto de Renda sob a folha de pagamento do funcionário.
 
 O Sistema Cadastra Empresas neste país para que 
 
