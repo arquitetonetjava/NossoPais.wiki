@@ -262,7 +262,5 @@ Os requisitos do software (contidos no Documento da Visão e Sistema de Leilão 
 
 | No feature | Features | No caso uso | Casos de Uso |
 | ------------- | ------------- | ------------- | ------------- |
-| Funcionário Público | Usuário que usará o sistema para cadastrar cidadões e empresas | * Se autentica * Cadastra Cidadãos * Cadastra Empresas | ------------- |
-| Funcionário | O funcionário do departamento de RH ou de Gestão de Pessoas podem cadastrar Funcionários e Lançar folhas | * Se autentica * Cadastra Funcionário * Lança Folhas de Pagamento | ------------- |
-| Empresário | Usuário que usará o sistema para Cadastrar Funcionários | * Se autentica * Cadastra Funcionários | ------------- |
-|Administrador | Acompanha o ciclo dos processos e estado do sistema | * Acesso full ao sistema | ------------- |
+| 1 | Autenticar no Sistema | 1.1 | Autenticar no Sistema |
+|  |  |  | Recuperar Senha |
