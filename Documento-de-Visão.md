@@ -263,4 +263,4 @@ Os requisitos do software (contidos no Documento da Visão e Sistema de Leilão 
 | No feature | Features | No caso uso | Casos de Uso |
 | ------------- | ------------- | ------------- | ------------- |
 | 1 | Autenticar no Sistema | 1.1 | Autenticar no Sistema |
-|  |  |  | Recuperar Senha |
+|  |  | 1.2 | Recuperar Senha |
