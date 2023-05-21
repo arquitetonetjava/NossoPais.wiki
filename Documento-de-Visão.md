@@ -268,4 +268,7 @@ Os requisitos do software (contidos no Documento da Visão e Sistema de Leilão 
 |  | Cadastrar Cidadão | 2.2 | Consultar Cidadão |
 |  | Cadastrar Cidadão | 2.3 | Alterar Cidadão |
 |  | Cadastrar Cidadão | 2.4 | Excluir Cidadão |
-| 2 | Cadastrar Cidadão | 2.1 | Cadastrar Cidadão |
+| 3 | Cadastrar Empresas | 3.1 | Cadastrar Empresa|
+| 3 | Cadastrar Empresas | 3.1 | Consultar Empresa|
+| 3 | Cadastrar Empresas | 3.1 | Alterar Empresa|
+| 3 | Cadastrar Empresas | 3.1 | Excluir Empresa|
