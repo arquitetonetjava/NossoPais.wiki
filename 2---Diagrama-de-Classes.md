@@ -11,3 +11,7 @@ Caso de uso 2 - Cadastrar Cidadão
 Caso de uso 3 - Cadastrar Empresa
 
 ![](https://github.com/arquitetonetjava/NossoPais/blob/main/Images/DiagramaDeClasses-UC3.png)
+
+Caso de uso 4 - Cadastrar Cargos
+
+![](https://github.com/arquitetonetjava/NossoPais/blob/main/Images/DiagramaDeClasses-UC3.png)
