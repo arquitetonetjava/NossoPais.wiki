@@ -256,17 +256,7 @@ Pós-condições: calculado imposto de renda sobre o salário.
 Extensões: sequências de passos dos fluxos alternativos do caso de uso: • Operação alternativa. Exemplo: o fluxo principal descreve depósito em conta corrente; os fluxos alternativos descrevem, o saque e a consulta ao saldo. • Exceções ocorridas em um fluxo normal de eventos. Exemplo: no caso de uso cadastro de cliente, emitir mensagem de erro para o cliente já cadastrado.
 Inclusões: lista de casos de uso usados pelo caso de uso corrente. Exemplo: busca de cliente na operação de busca, alteração e remoção.
 
-
-Implementar massa de dados País, Estados e Municípios.
-
-Cadastro de Impostos - (Federal, estadual e municipal)
-
 ## 6. Relação entre Funções do Software e Casos de Uso
 
 Os requisitos do software (contidos no Documento da Visão e Sistema de Leilão virtual – Requisitos do sistema) dão base aos Casos de Uso para que se desenvolva os recursos necessários no sistema. Na tabela mostra a relação entre os requisitos e os casos de uso.
-
-
-Implementar massa de dados País, Estados e Municípios.
-
-Cadastro de Impostos - (Federal, estadual e municipal)
 
