@@ -22,4 +22,4 @@ Caso de uso 5 - Lançar Folha de Pagamento
 
 Caso de uso 6 - Calcular Imposto de Renda
 
-![](https://github.com/arquitetonetjava/NossoPais/blob/main/Images/DiagramaDeClasses-UC6.png)
+![](https://github.com/arquitetonetjava/NossoPais/blob/main/Images/DiagramaDeClasses-UC7.png)
