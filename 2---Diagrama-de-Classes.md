@@ -19,3 +19,7 @@ Caso de uso 4 - Cadastrar Cargos
 Caso de uso 5 - Lançar Folha de Pagamento
 
 ![](https://github.com/arquitetonetjava/NossoPais/blob/main/Images/DiagramaDeClasses-UC6.png)
+
+Caso de uso 6 - Calcular Imposto de Renda
+
+![](https://github.com/arquitetonetjava/NossoPais/blob/main/Images/DiagramaDeClasses-UC6.png)
