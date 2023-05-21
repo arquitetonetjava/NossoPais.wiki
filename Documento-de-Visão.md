@@ -75,7 +75,7 @@ Descrição sussinta dos casos de uso:
 
 Nesse tópico é detalhado os casos de uso:
 
-## Autenticar no Sistema
+### Autenticar no Sistema
 
 Identificador do Caso de Uso: 1
 
@@ -105,7 +105,7 @@ Pós-condições: Cidadão logado.
 
 Extensões: .
 
-## Cadastrar Cidadão
+### Cadastrar Cidadão
 
 Identificador do Caso de Uso: 2
 
@@ -137,7 +137,7 @@ Pós-condições: Cidadão cadastrado.
 
 Extensões: .
 
-## Cadastrar Empresas
+### Cadastrar Empresas
 
 Identificador do Caso de Uso: 3
 
@@ -165,7 +165,7 @@ Sequência de Eventos: descrição dos passos da sequência do fluxo principal d
 Pós-condições: calculado imposto de renda sobre o salário.
 
 
-## Cadastrar Cargos
+### Cadastrar Cargos
 
 
 Identificador do Caso de Uso: 4
@@ -195,7 +195,7 @@ Pós-condições: Cidadão cadastrado.
 
 Extensões: .
 
-## Lançar Folha de Pagamento
+### Lançar Folha de Pagamento
 
 Identificador do Caso de Uso: 5
 
@@ -225,7 +225,7 @@ Pós-condições: Lançado Folha de Pagamento.
 
 Extensões: .
 
-## Calcular Imposto de Renda
+### Calcular Imposto de Renda
 
 Identificador do Caso de Uso: 6
 
@@ -261,7 +261,7 @@ Implementar massa de dados País, Estados e Municípios.
 
 Cadastro de Impostos - (Federal, estadual e municipal)
 
-6.	Relação entre Funções do Software e Casos de Uso
+## 6. Relação entre Funções do Software e Casos de Uso
 
 Os requisitos do software (contidos no Documento da Visão e Sistema de Leilão virtual – Requisitos do sistema) dão base aos Casos de Uso para que se desenvolva os recursos necessários no sistema. Na tabela mostra a relação entre os requisitos e os casos de uso.
 
