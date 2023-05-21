@@ -260,3 +260,9 @@ Inclusões: lista de casos de uso usados pelo caso de uso corrente. Exemplo: bus
 
 Os requisitos do software (contidos no Documento da Visão e Sistema de Leilão virtual – Requisitos do sistema) dão base aos Casos de Uso para que se desenvolva os recursos necessários no sistema. Na tabela mostra a relação entre os requisitos e os casos de uso.
 
+| Atores	  | Descrição | Características |
+| ------------- | ------------- | ------------- |
+| Funcionário Público | Usuário que usará o sistema para cadastrar cidadões e empresas | * Se autentica * Cadastra Cidadãos * Cadastra Empresas |
+| Funcionário | O funcionário do departamento de RH ou de Gestão de Pessoas podem cadastrar Funcionários e Lançar folhas | * Se autentica * Cadastra Funcionário * Lança Folhas de Pagamento |
+| Empresário | Usuário que usará o sistema para Cadastrar Funcionários | * Se autentica * Cadastra Funcionários |
+|Administrador | Acompanha o ciclo dos processos e estado do sistema | * Acesso full ao sistema |
