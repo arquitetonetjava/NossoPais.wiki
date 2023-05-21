@@ -2,7 +2,8 @@
 
 Caso de uso 1 - Autenticar no Sistema
 
-![](https://github.com/arquitetonetjava/NossoPais/blob/main/Images/DiagramaDeClasses.png)
+![](https://github.com/arquitetonetjava/NossoPais/blob/main/Images/DiagramaDeClasses-UC1.png)
 
 Caso de uso 2 - Cadastrar Cidadão
 
+![](https://github.com/arquitetonetjava/NossoPais/blob/main/Images/DiagramaDeClasses-UC1.png)
