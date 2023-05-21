@@ -72,7 +72,7 @@ Descrição sussinta dos casos de uso:
 6. Lançar Folha de Pagamento -> Responsável por fazer todas as tarefas relacionadas à folha de pagamento do funcionário.
  
 
-## 5.Descrição de Casos de Uso
+## 5. Descrição de Casos de Uso
 
 Nesse tópico é detalhado os casos de uso:
 
