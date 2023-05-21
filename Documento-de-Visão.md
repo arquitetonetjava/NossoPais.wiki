@@ -278,3 +278,7 @@ Os requisitos do software (contidos no Documento da Visão e Sistema de Leilão 
 |  |  | 4.4 | Excluir Cargo |
 | 5 | Lançar Folha de Pagamento | 5.1 | Lançar Folha de Pagamento |
 | 6 | Calcular de Imposto de Renda | 6.1 | Calcular de Imposto de Renda |
+
+7.	Referências
+
+Documento de Visão do Curso de MBA em Engenharia de Software - PECE/POLI
