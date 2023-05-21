@@ -264,4 +264,7 @@ Os requisitos do software (contidos no Documento da Visão e Sistema de Leilão 
 | ------------- | ------------- | ------------- | ------------- |
 | 1 | Autenticar no Sistema | 1.1 | Autenticar no Sistema |
 |  |  | 1.2 | Recuperar Senha |
-| 2 | Cadastrar Cidadão | 1.1 | Autenticar no Sistema |
+| 2 | Cadastrar Cidadão | 2.1 | Cadastrar Cidadão |
+| 2 | Cadastrar Cidadão | 2.1 | Cadastrar Cidadão |
+| 2 | Cadastrar Cidadão | 2.1 | Cadastrar Cidadão |
+| 2 | Cadastrar Cidadão | 2.1 | Cadastrar Cidadão |
