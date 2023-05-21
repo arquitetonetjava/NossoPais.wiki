@@ -223,7 +223,7 @@ Sequência de Eventos:
 
 Pós-condições: Lançado Folha de Pagamento.
 
-Extensões: .
+Extensões: Executar o Caso de Uso 6 para calculo do imposto de renda.
 
 ### Calcular Imposto de Renda
 
