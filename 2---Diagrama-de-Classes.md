@@ -15,3 +15,7 @@ Caso de uso 3 - Cadastrar Empresa
 Caso de uso 4 - Cadastrar Cargos
 
 ![](https://github.com/arquitetonetjava/NossoPais/blob/main/Images/DiagramaDeClasses-UC3.png)
+
+Caso de uso 5 - Lançar Folha de Pagamento
+
+![](https://github.com/arquitetonetjava/NossoPais/blob/main/Images/DiagramaDeClasses-UC6.png)
