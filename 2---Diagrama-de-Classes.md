@@ -9,3 +9,5 @@ Caso de uso 2 - Cadastrar Cidadão
 ![](https://github.com/arquitetonetjava/NossoPais/blob/main/Images/DiagramaDeClasses-UC1.png)
 
 Caso de uso 3 - Cadastrar Empresa
+
+![](https://github.com/arquitetonetjava/NossoPais/blob/main/Images/DiagramaDeClasses-UC3.png)
