@@ -229,7 +229,7 @@ Extensões: Executar o Caso de Uso 6 para calculo do imposto de renda.
 
 Identificador do Caso de Uso: 6
 
-Nome: Calculo de Imposto de Renda
+Nome: Calcular de Imposto de Renda
 
 Descrição: Serviço para cálculo de imposto de renda.
 
@@ -265,14 +265,16 @@ Os requisitos do software (contidos no Documento da Visão e Sistema de Leilão 
 | 1 | Autenticar no Sistema | 1.1 | Autenticar no Sistema |
 |  |  | 1.2 | Recuperar Senha |
 | 2 | Cadastrar Cidadão | 2.1 | Cadastrar Cidadão |
-|  | Cadastrar Cidadão | 2.2 | Consultar Cidadão |
-|  | Cadastrar Cidadão | 2.3 | Alterar Cidadão |
-|  | Cadastrar Cidadão | 2.4 | Excluir Cidadão |
+|  |  | 2.2 | Consultar Cidadão |
+|  |  | 2.3 | Alterar Cidadão |
+|  |  | 2.4 | Excluir Cidadão |
 | 3 | Cadastrar Empresas | 3.1 | Cadastrar Empresa |
-|  | Cadastrar Empresas | 3.2 | Consultar Empresa |
-|  | Cadastrar Empresas | 3.3 | Alterar Empresa |
-|  | Cadastrar Empresas | 3.4 | Excluir Empresa |
-| 4 | Cadastrar Empresas | 4.1 | Cadastrar Cargo |
-| 4 | Cadastrar Empresas | 4.2 | Consultar Cargo |
-| 4 | Cadastrar Empresas | 4.3 | Alterar Cargo |
-| 4 | Cadastrar Empresas | 4.4 | Excluir Cargo |
+|  |  | 3.2 | Consultar Empresa |
+|  |  | 3.3 | Alterar Empresa |
+|  |  | 3.4 | Excluir Empresa |
+| 4 | Cadastrar Cargo  | 4.1 | Cadastrar Cargo |
+|  |  | 4.2 | Consultar Cargo |
+|  |  | 4.3 | Alterar Cargo |
+|  |  | 4.4 | Excluir Cargo |
+| 5 | Lançar Folha de Pagamento | 5.1 | Lançar Folha de Pagamento |
+| 6 | Calcular de Imposto de Renda | 6.1 | Calcular de Imposto de Renda |
