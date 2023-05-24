@@ -7,8 +7,8 @@
 
 | Arquitetura de Soluções / Infra | % Concluído |
 | ------------------------ | ------------- | 
-| Linux  | 100 %  | 
-| Kubernetes  | 100 %  |
+| Linux  | 60 %  | 
+| Kubernetes  | 60 %  |
 | Kafka  | 0 %  |
 | Identity Solution  | 0 %  |
 | Containers front-end  | 0 %  |
