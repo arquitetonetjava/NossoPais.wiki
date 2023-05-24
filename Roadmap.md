@@ -1,6 +1,6 @@
 | Engenharia de Software | % Concluído | 
 | ------------------------ | ------------- | 
-| Engenharia de Requisitos  | 10 %  |
+| Engenharia de Requisitos  | 20 %  |
 | Análise e Projeto Orientado a Objetos  | 30 %  | 
 | Tecnologias de Implementação de Sistemas de Software  | 0 %  | 
 | Validação de Sistema de Software  | 0 % | 
